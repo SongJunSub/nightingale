@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: nightingale
+
+aws:
+  region: us-east-1 # ap-northeast-2
+  accessKeyId: ${AWS_ACCESS_KEY_ID:your-aws-access-key-id}
+  secretKey: ${AWS_SECRET_ACCESS_KEY:your-aws-secret-access-key}
